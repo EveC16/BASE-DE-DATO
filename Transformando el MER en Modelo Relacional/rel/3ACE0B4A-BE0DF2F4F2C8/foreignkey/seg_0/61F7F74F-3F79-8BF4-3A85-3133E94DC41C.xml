@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="61F7F74F-3F79-8BF4-3A85-3133E94DC41C" containerWithKeyObject="A9ABB5EB-031D-BD7F-1737-8E8D7A08A96D" localFKIndex="4ED0EA4D-6582-3078-0632-E700DFC088A4" name="FK_PROVEEDOR_EMPRESA_PROVEEDOR">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>C06B7129-203A-AFEC-4ADC-09058573B3FD</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<referredTableLongName>PROVEEDOR</referredTableLongName>
+<arc>8BD82C8E-8E81-A113-3363-4A83BB933804</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>631F7394-C7C9-E3A7-8043-43E8C54952B6</referredTableID>
+<keyObject>B7C7EBF9-29D4-53A4-524F-40AFFDC3190B</keyObject>
+<referredKeyID>B7C7EBF9-29D4-53A4-524F-40AFFDC3190B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rut,DIRECCION_id_direccion</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

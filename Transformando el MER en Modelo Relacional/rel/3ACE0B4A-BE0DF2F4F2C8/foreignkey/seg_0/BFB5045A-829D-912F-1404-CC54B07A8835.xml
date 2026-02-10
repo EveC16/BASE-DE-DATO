@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BFB5045A-829D-912F-1404-CC54B07A8835" containerWithKeyObject="631F7394-C7C9-E3A7-8043-43E8C54952B6" localFKIndex="F4C3F879-427C-D563-7822-B61EE0003F3B" name="PROVEEDOR_DIRECCION_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>496CE9C0-6D89-52DE-3706-4DA2F5F6D5F6</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<referredTableLongName>DIRECCION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B4B3305F-FC25-0ECC-6879-CDA6BDCBAD71</referredTableID>
+<keyObject>3EAD9B4B-EF39-7F06-60C1-D704215862BD</keyObject>
+<referredKeyID>3EAD9B4B-EF39-7F06-60C1-D704215862BD</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_direccion</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,236 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5102FED8-7212-363E-E020-526C02CEE092" name="PRODUCTO">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>756666BE-E124-F966-E050-B1194AEBC24A</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_producto" id="C2044DFC-A2F3-89DD-59A1-C2F705C602FB">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>BD77A8B0-0363-B87B-0458-ACFBDADD0B43</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_producto" id="2E07E4B4-3772-9D5F-5220-42608D8E6DDF">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>1126ED2B-3DBB-F79B-7EB5-0C3DB747A840</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion_p" id="FF3F0955-AF19-8321-AD9F-16CBFB600216">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>5347762D-A395-F9D9-D239-D1AED275DDA0</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_vencimiento" id="A5080CE3-0297-6653-22DF-5E500C764C7D">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>3E91B926-9125-A8E5-92FA-C98711164678</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MODELO_PRODUCTO_id_modelo" id="EC3AB42D-A338-E448-A854-34290FDCA983">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>0A4C4D1F-1EF9-EBC1-7240-35D51ADF1747</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D1433BB4-BA6C-AC68-E3C0-8E746F0DB92F" referredColumn="265A0135-AE0F-ACA2-8576-0AE37F306523"/>
+</associations>
+</Column>
+<Column name="MODELO_PRODUCTO_MARCA_PRODUCTO_id_marca" id="A5CEA933-E25F-51B4-9356-1655A0902A97">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>1C650116-4CD0-1CC8-D69E-13A6AE20F075</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D1433BB4-BA6C-AC68-E3C0-8E746F0DB92F" referredColumn="7970C12C-C017-654B-AB38-816B02BB9A39"/>
+</associations>
+</Column>
+<Column name="SUCURSAL_id_sucursal" id="DDF9B22E-8EE4-AD5D-DCB8-4BF8B1BC282B">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>C6DC2F9B-8B75-DFFB-320E-805518A476D0</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E238163D-3CE0-17C4-A5A0-0200B77420F1" referredColumn="49118EED-A7C0-4F0B-FABB-EB8118BCCE82"/>
+</associations>
+</Column>
+<Column name="BOLETA_id_boleta" id="69BA9828-73E7-7812-019C-D41AB8EE3027">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>62E2974E-87EC-F71A-05E2-682F0DDB236D</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EE0D9AE7-2545-C029-A3B5-C2408FC072E4" referredColumn="5551105D-A1F1-B586-2C0B-89D088D0CD7C"/>
+</associations>
+</Column>
+<Column name="PRECIO_id_precio" id="069AF8A1-6577-35E9-DCE2-1139C6677456">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>97CD6DC2-62B2-B6B0-6516-DB237F8601FB</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4BB3C617-6555-7169-DC4D-CCB147707457" referredColumn="79408897-CDFD-B5EE-F011-40BEBE469B0B"/>
+</associations>
+</Column>
+<Column name="BOLETA_id_cliente" id="D6A53B9D-3F46-B881-1655-E2ABAAA01FDD">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>363F6FD0-31D2-F989-6AF1-13B3219E9447</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EE0D9AE7-2545-C029-A3B5-C2408FC072E4" referredColumn="D140EA45-9C23-D2D9-DAB4-F90DB60CA66B"/>
+</associations>
+</Column>
+<Column name="cantidad" id="739D3FA8-3E53-B685-ADF9-097FF05E3E8A">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>5FF9296A-FDDF-4779-EDB2-7C8A9F8ED5F2</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,6,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isRelationshipColumn>true</isRelationshipColumn>
+<dependOnForeignKeyID>EE0D9AE7-2545-C029-A3B5-C2408FC072E4</dependOnForeignKeyID>
+<isDependOnFK_AsMandatory>true</isDependOnFK_AsMandatory>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A5AD7C2A-FF41-946C-B291-F34A1DBFB7D3" name="PRODUCTO_PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>A90717EC-F9E1-A798-818A-A0D7AB3CE36C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C2044DFC-A2F3-89DD-59A1-C2F705C602FB"/>
+<colUsage columnID="EC3AB42D-A338-E448-A854-34290FDCA983"/>
+<colUsage columnID="A5CEA933-E25F-51B4-9356-1655A0902A97"/>
+<colUsage columnID="DDF9B22E-8EE4-AD5D-DCB8-4BF8B1BC282B"/>
+<colUsage columnID="069AF8A1-6577-35E9-DCE2-1139C6677456"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5FE5E21B-705C-7161-D774-47EABA29C471" name="PRODUCTO_BOLETA_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>2E8D27AF-5981-5E99-F1E2-F3772979004C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="69BA9828-73E7-7812-019C-D41AB8EE3027"/>
+<colUsage columnID="D6A53B9D-3F46-B881-1655-E2ABAAA01FDD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0ED1F4E1-4A8F-9A9F-6888-2DA130CE76FF" name="PRODUCTO_PRECIO_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>F42FC03D-3A1D-A583-7147-A087C016F4E6</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="069AF8A1-6577-35E9-DCE2-1139C6677456"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0681F4FE-153B-6542-89A2-04F9D4044799" name="PRODUCTO_MODELO_PRODUCTO_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>6DA42CC1-9028-B4A6-A6AB-8C8F24E1B4A3</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC3AB42D-A338-E448-A854-34290FDCA983"/>
+<colUsage columnID="A5CEA933-E25F-51B4-9356-1655A0902A97"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DBD49E8A-1402-D9DA-BE8D-007127CCE1E5" name="FK_PRODUCTO_SUCURSAL">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>1C082036-FD1A-25C7-2D86-55D00AACE56C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DDF9B22E-8EE4-AD5D-DCB8-4BF8B1BC282B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

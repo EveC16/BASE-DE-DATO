@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="45E0C91A-E333-149F-062B-C641B912D1D3" name="MARCA_PRODUCTO">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:59:56 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_marca" id="CC2FEBEA-41DC-CBFA-31D0-11F2CB090EFB">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:02:07 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_marca" id="3E29BF74-3B9F-52A6-2946-462ED254F1BD">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:02:33 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D24E4A4F-A2FA-6B5B-FC2E-6CAC64E27501" name="MARCA PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:02:21 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CC2FEBEA-41DC-CBFA-31D0-11F2CB090EFB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

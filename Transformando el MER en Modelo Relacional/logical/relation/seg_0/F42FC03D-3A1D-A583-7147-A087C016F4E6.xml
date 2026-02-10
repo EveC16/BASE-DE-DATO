@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PRECIO" directorySegmentName="seg_0" id="F42FC03D-3A1D-A583-7147-A087C016F4E6">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:12:12 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<sourcePk>5245B8D6-28C7-BC3F-615B-1B2892CF2CA7</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>Asociado</nameOnSource>
+<nameOnTarget>Posee</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>FAF2F0FE-E100-08A4-2BE7-9035D32B5D7F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>756666BE-E124-F966-E050-B1194AEBC24A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

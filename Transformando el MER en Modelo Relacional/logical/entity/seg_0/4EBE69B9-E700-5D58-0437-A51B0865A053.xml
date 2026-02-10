@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4EBE69B9-E700-5D58-0437-A51B0865A053" name="PAIS">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:37:16 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_pais" id="8BDBD04F-8D23-3CC8-7FE8-4ABC6A9C0DCD">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:37:21 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_pais" id="7FBE4C86-4924-6A40-F64C-496E75706002">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:37:35 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8E1212D4-149E-FED4-DC23-3A2C7A968FF2" name="PAIS PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:37:33 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8BDBD04F-8D23-3CC8-7FE8-4ABC6A9C0DCD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

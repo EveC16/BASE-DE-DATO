@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C2ACB937-7263-2323-36E2-F6B5727B240C" name="SUCURSAL">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:43:52 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_sucursal" id="D91F6C2A-8999-C06B-3FA1-ED8D3B5507A4">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:45:05 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_sucursal" id="895BFC21-DA36-D889-9B81-168C550B7403">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:45:40 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_comuna" id="721EC6E6-4344-07A5-A2A8-40C9AE77DD17">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:47:18 UTC</createdTime>
+<generatorID>1F0384D5-41CF-A2F8-CEC3-4E7C8915EF9B</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>BE83A40D-7024-D167-107E-3AE4694FE4D9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_ciudad" id="D79F30E7-7C20-5666-6356-8AC939359AF4">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:17:30 UTC</createdTime>
+<generatorID>1F0384D5-41CF-A2F8-CEC3-4E7C8915EF9B</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>649FBC5D-8ADE-94B5-219A-4FD5321D2199</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_region" id="ADA8159A-8D34-AEC9-B9D9-DA2C81BD4E26">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:18:27 UTC</createdTime>
+<generatorID>1F0384D5-41CF-A2F8-CEC3-4E7C8915EF9B</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>5D17561D-6C14-DA97-F734-267FB762CAD8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pais" id="B404A48D-1C1A-89BA-A8D8-75343DE492FB">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:19:12 UTC</createdTime>
+<generatorID>1F0384D5-41CF-A2F8-CEC3-4E7C8915EF9B</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>C8C5BE6D-CD8A-EED2-92A8-6EFE4E0D0EAA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4779ED8D-43A6-1C55-96E9-E61A23915F2A" name="SUCURSAL PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:45:31 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D91F6C2A-8999-C06B-3FA1-ED8D3B5507A4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

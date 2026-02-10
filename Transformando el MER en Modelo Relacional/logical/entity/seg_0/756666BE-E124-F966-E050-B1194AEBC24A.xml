@@ -1,0 +1,179 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="756666BE-E124-F966-E050-B1194AEBC24A" name="PRODUCTO">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:52:10 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_producto" id="BD77A8B0-0363-B87B-0458-ACFBDADD0B43">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:52:18 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_producto" id="1126ED2B-3DBB-F79B-7EB5-0C3DB747A840">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:56:09 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion_p" id="5347762D-A395-F9D9-D239-D1AED275DDA0">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:56:29 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_vencimiento" id="3E91B926-9125-A8E5-92FA-C98711164678">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:57:10 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_modelo" id="0A4C4D1F-1EF9-EBC1-7240-35D51ADF1747">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:34:02 UTC</createdTime>
+<generatorID>6DA42CC1-9028-B4A6-A6AB-8C8F24E1B4A3</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>573E69A5-C0A6-0267-4996-82DD2C7098AF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_marca" id="1C650116-4CD0-1CC8-D69E-13A6AE20F075">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:34:02 UTC</createdTime>
+<generatorID>6DA42CC1-9028-B4A6-A6AB-8C8F24E1B4A3</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>4908732E-8BC3-C6DA-7274-8E535BF02B5B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_sucursal" id="C6DC2F9B-8B75-DFFB-320E-805518A476D0">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:49:42 UTC</createdTime>
+<generatorID>1C082036-FD1A-25C7-2D86-55D00AACE56C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>D91F6C2A-8999-C06B-3FA1-ED8D3B5507A4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_boleta" id="62E2974E-87EC-F71A-05E2-682F0DDB236D">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:01:35 UTC</createdTime>
+<generatorID>2E8D27AF-5981-5E99-F1E2-F3772979004C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>9F9F5E3E-E3E9-59DB-E962-171B78C69E72</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_precio" id="97CD6DC2-62B2-B6B0-6516-DB237F8601FB">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:12:12 UTC</createdTime>
+<generatorID>F42FC03D-3A1D-A583-7147-A087C016F4E6</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>E0B11FD4-7D7E-09FE-D684-8B5F5A6A9324</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_cliente" id="363F6FD0-31D2-F989-6AF1-13B3219E9447">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:15:41 UTC</createdTime>
+<generatorID>2E8D27AF-5981-5E99-F1E2-F3772979004C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>C66ACD04-C6EC-F416-2A67-11EB6E445B68</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A90717EC-F9E1-A798-818A-A0D7AB3CE36C" name="PRODUCTO PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 00:52:35 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BD77A8B0-0363-B87B-0458-ACFBDADD0B43</attributeRef>
+<attributeRef>0A4C4D1F-1EF9-EBC1-7240-35D51ADF1747</attributeRef>
+<attributeRef>1C650116-4CD0-1CC8-D69E-13A6AE20F075</attributeRef>
+<attributeRef>C6DC2F9B-8B75-DFFB-320E-805518A476D0</attributeRef>
+<attributeRef>97CD6DC2-62B2-B6B0-6516-DB237F8601FB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

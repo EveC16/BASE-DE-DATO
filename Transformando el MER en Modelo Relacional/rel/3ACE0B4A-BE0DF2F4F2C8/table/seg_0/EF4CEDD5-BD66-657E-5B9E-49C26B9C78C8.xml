@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EF4CEDD5-BD66-657E-5B9E-49C26B9C78C8" name="CIUDAD">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>8E75EF28-3D17-F35A-725C-46F894E486D2</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_ciudad" id="9802998E-C421-C9CE-CD9B-068E846085A9">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>463E15F7-49B1-914D-4A32-23D99E445418</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_ciudad" id="8277BF51-44DD-DA9B-DA15-CD5E3F7E107C">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>3C86F4D9-6AD6-77A7-34DD-F2ADDBC1078F</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REGION_id_region" id="C3859582-1E5A-4218-B225-DF0C7E4CAEA9">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>49349644-81CA-B879-0F66-5A2EEBF91A59</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3FC2862C-02F0-8AA7-FFDA-FB7A184CA64E" referredColumn="8FC2596A-E518-F85D-7CF6-3075F027FD63"/>
+</associations>
+</Column>
+<Column name="REGION_PAIS_id_pais" id="E3D69CC7-106A-C23B-CC4B-6F2864786D09">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>316B8122-DF21-A297-8640-9B4777B762B7</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3FC2862C-02F0-8AA7-FFDA-FB7A184CA64E" referredColumn="CA1D434B-9B9B-C649-6C1B-513BA1C75592"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E2A18B5B-AC62-076C-F4CD-FB347499C2EE" name="CIUDAD_PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>D5CC2672-BF1B-0292-37C4-8B5CC3A637C9</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9802998E-C421-C9CE-CD9B-068E846085A9"/>
+<colUsage columnID="C3859582-1E5A-4218-B225-DF0C7E4CAEA9"/>
+<colUsage columnID="E3D69CC7-106A-C23B-CC4B-6F2864786D09"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="71C7CB90-52AE-8FCA-FE8C-7DD4930FBEFD" name="CIUDAD_REGION_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>DAE38E20-CFD8-FE91-C64D-338077B48176</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C3859582-1E5A-4218-B225-DF0C7E4CAEA9"/>
+<colUsage columnID="E3D69CC7-106A-C23B-CC4B-6F2864786D09"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

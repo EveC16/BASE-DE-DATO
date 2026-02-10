@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A9ABB5EB-031D-BD7F-1737-8E8D7A08A96D" name="PROVEEDOR_EMPRESA">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>CF2BA475-3ADE-1E63-E5BE-DD6277776534</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="762105BF-F05A-883A-7F38-CE7B50D49423">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>1F92A762-0BC1-52F3-D01C-D6D63F87B087</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="61F7F74F-3F79-8BF4-3A85-3133E94DC41C" referredColumn="A072C77E-2A3A-59F4-DF03-847B9144FF8E"/>
+</associations>
+</Column>
+<Column name="sitio_web" id="9231392D-D87A-ADDA-AD2F-CC8824272932">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>BADDFA20-DB87-0B5B-51D9-7EC686479130</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_direccion" id="E1AAC2F1-A9FA-9578-F05D-8EE26090463A">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>1F42C634-80A9-21FF-51F6-ABB2A6D7A0CB</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="61F7F74F-3F79-8BF4-3A85-3133E94DC41C" referredColumn="0B357B75-BC63-7C68-69E0-651816AD9AB1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="045A998B-15B1-F418-82D9-5E572F503288" name="PROVEEDOR_EMPRESA_PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>58F394EB-896F-CA80-4AAE-3A75DB67E971</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="762105BF-F05A-883A-7F38-CE7B50D49423"/>
+<colUsage columnID="E1AAC2F1-A9FA-9578-F05D-8EE26090463A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4ED0EA4D-6582-3078-0632-E700DFC088A4" name="FK_PROVEEDOR_EMPRESA_PROVEEDOR">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>C06B7129-203A-AFEC-4ADC-09058573B3FD</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="762105BF-F05A-883A-7F38-CE7B50D49423"/>
+<colUsage columnID="E1AAC2F1-A9FA-9578-F05D-8EE26090463A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

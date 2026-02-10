@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3F0D6AD1-B2C6-B036-DE91-1399108AD08E" name="COMUNA">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:34:09 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_comuna" id="BE83A40D-7024-D167-107E-3AE4694FE4D9">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:34:19 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_comuna" id="E104FCD4-E396-3E06-07F6-0957B6120EDE">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:34:43 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_ciudad" id="649FBC5D-8ADE-94B5-219A-4FD5321D2199">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:17:30 UTC</createdTime>
+<generatorID>45FF13CB-587D-A7BE-7820-342452750003</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>463E15F7-49B1-914D-4A32-23D99E445418</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_region" id="5D17561D-6C14-DA97-F734-267FB762CAD8">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:18:27 UTC</createdTime>
+<generatorID>45FF13CB-587D-A7BE-7820-342452750003</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>49349644-81CA-B879-0F66-5A2EEBF91A59</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pais" id="C8C5BE6D-CD8A-EED2-92A8-6EFE4E0D0EAA">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:19:12 UTC</createdTime>
+<generatorID>45FF13CB-587D-A7BE-7820-342452750003</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<referedAttribute>316B8122-DF21-A297-8640-9B4777B762B7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6ED5CE05-57F3-52B2-B0C2-0AA3BB0D2271" name="COMUNA PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 23:34:38 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BE83A40D-7024-D167-107E-3AE4694FE4D9</attributeRef>
+<attributeRef>649FBC5D-8ADE-94B5-219A-4FD5321D2199</attributeRef>
+<attributeRef>5D17561D-6C14-DA97-F734-267FB762CAD8</attributeRef>
+<attributeRef>C8C5BE6D-CD8A-EED2-92A8-6EFE4E0D0EAA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

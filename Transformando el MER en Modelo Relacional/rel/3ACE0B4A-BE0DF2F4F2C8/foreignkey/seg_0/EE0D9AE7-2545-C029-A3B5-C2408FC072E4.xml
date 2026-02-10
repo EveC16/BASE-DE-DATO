@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EE0D9AE7-2545-C029-A3B5-C2408FC072E4" containerWithKeyObject="5102FED8-7212-363E-E020-526C02CEE092" localFKIndex="5FE5E21B-705C-7161-D774-47EABA29C471" name="PRODUCTO_BOLETA_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>2E8D27AF-5981-5E99-F1E2-F3772979004C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<referredTableLongName>BOLETA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>97CE62D7-2C2B-1889-EB72-84214CC9EE43</referredTableID>
+<keyObject>0A5BF4C6-D4B4-3D6D-6B1B-DF5F7C05E0F8</keyObject>
+<referredKeyID>0A5BF4C6-D4B4-3D6D-6B1B-DF5F7C05E0F8</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_boleta,CLIENTE_id_cliente</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

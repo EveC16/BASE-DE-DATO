@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="SUCURSAL_PRODUCTO" directorySegmentName="seg_0" id="1C082036-FD1A-25C7-2D86-55D00AACE56C">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:49:42 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<sourcePk>4779ED8D-43A6-1C55-96E9-E61A23915F2A</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>Vende</nameOnSource>
+<nameOnTarget>Existe</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C2ACB937-7263-2323-36E2-F6B5727B240C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>756666BE-E124-F966-E050-B1194AEBC24A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

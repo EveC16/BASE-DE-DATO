@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="REGION_CIUDAD" directorySegmentName="seg_0" id="DAE38E20-CFD8-FE91-C64D-338077B48176">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:18:27 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<sourcePk>9DE06838-E0F2-7FC1-54B8-2EE9F31DCD1A</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>Contiene</nameOnSource>
+<nameOnTarget>Pertenece</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>30064295-55D7-10D4-0F52-CCD615096242</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8E75EF28-3D17-F35A-725C-46F894E486D2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

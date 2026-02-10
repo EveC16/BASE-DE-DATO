@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BEDDE35F-C4FF-E024-C7FA-23132594CE6B" containerWithKeyObject="142BE9AF-4D26-66AF-DCF7-A27C4A10D8BA" localFKIndex="2582F87C-720E-851B-CF98-AFB3DF716D68" name="FK_REGION_PAIS">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>516B11DC-59D1-DF44-DE38-246DE6E52692</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<referredTableLongName>PAIS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>248AA76D-92B7-79A2-9779-F8733BD60D26</referredTableID>
+<keyObject>F9391EE4-26BC-93F7-D5C2-5EA6EEFAD43F</keyObject>
+<referredKeyID>F9391EE4-26BC-93F7-D5C2-5EA6EEFAD43F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_pais</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

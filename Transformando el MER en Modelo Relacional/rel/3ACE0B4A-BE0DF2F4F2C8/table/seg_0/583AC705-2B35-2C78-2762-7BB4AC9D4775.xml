@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="583AC705-2B35-2C78-2762-7BB4AC9D4775" name="SUCURSAL">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>C2ACB937-7263-2323-36E2-F6B5727B240C</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_sucursal" id="49118EED-A7C0-4F0B-FABB-EB8118BCCE82">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>D91F6C2A-8999-C06B-3FA1-ED8D3B5507A4</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_sucursal" id="B54A1CE6-57F8-91C1-961A-B024A5FDE91A">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>895BFC21-DA36-D889-9B81-168C550B7403</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COMUNA_id_comuna" id="304515BE-BDC2-0920-A7A8-31DF1534A682">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>721EC6E6-4344-07A5-A2A8-40C9AE77DD17</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C2AAADF-DC55-2A6E-DCA0-9B17DE8656FD" referredColumn="7555F4BB-DF26-B502-7E78-5DBC2D1D44B4"/>
+</associations>
+</Column>
+<Column name="COMUNA_CIUDAD_id_ciudad" id="20DAF14F-FE4A-0891-4026-86B4D8980876">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>D79F30E7-7C20-5666-6356-8AC939359AF4</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C2AAADF-DC55-2A6E-DCA0-9B17DE8656FD" referredColumn="30FF7722-CCA2-F9EB-70BF-3348CC1131DA"/>
+</associations>
+</Column>
+<Column name="COMUNA_CIUDAD_id_region" id="ADB7C602-966D-DEFC-767D-A4364FB4DDF6">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>ADA8159A-8D34-AEC9-B9D9-DA2C81BD4E26</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C2AAADF-DC55-2A6E-DCA0-9B17DE8656FD" referredColumn="FA3A189A-9733-E4D3-6A09-0A20F865E7B1"/>
+</associations>
+</Column>
+<Column name="COMUNA_CIUDAD_id_pais" id="A370A1B9-D450-D648-ACC9-0BA48A425FB2">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>B404A48D-1C1A-89BA-A8D8-75343DE492FB</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C2AAADF-DC55-2A6E-DCA0-9B17DE8656FD" referredColumn="514B8D46-940D-00C2-A940-3522643B0748"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A0603B7E-9D57-33DE-9FB5-6F937C97039B" name="SUCURSAL_PK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>4779ED8D-43A6-1C55-96E9-E61A23915F2A</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="49118EED-A7C0-4F0B-FABB-EB8118BCCE82"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A5EF4FB3-25DB-66AC-A88A-B685D60A8584" name="SUCURSAL_COMUNA_FK">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>1F0384D5-41CF-A2F8-CEC3-4E7C8915EF9B</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="304515BE-BDC2-0920-A7A8-31DF1534A682"/>
+<colUsage columnID="20DAF14F-FE4A-0891-4026-86B4D8980876"/>
+<colUsage columnID="ADB7C602-966D-DEFC-767D-A4364FB4DDF6"/>
+<colUsage columnID="A370A1B9-D450-D648-ACC9-0BA48A425FB2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

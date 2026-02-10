@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="FF591A5E-F2D4-3815-93CE-8F788584315A" mainViewID="5AA001B6-747E-A0D0-1324-A5273E63EEE1">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-09 22:20:52 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

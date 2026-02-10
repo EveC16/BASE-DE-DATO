@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="5180C607-8D93-D9A0-E5D7-142A116DA369" containerWithKeyObject="5A33A317-47B5-02E8-9CDE-9EFE850E4B47" localFKIndex="B5A7A0C6-8FE6-C3DC-A047-51CDFAF109C7" name="FK_MODELO_PRODUCTO_MARCA_PRODUCTO">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 02:31:16 UTC</createdTime>
+<generatorID>D3136516-7290-8D3A-FD9D-E91F69660CE7</generatorID>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<referredTableLongName>MARCA_PRODUCTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>88CAB91E-93EA-EA47-DAB2-FC4220BE168A</referredTableID>
+<keyObject>F4EEC326-FEC9-6BD8-BFE1-6BBD934E727E</keyObject>
+<referredKeyID>F4EEC326-FEC9-6BD8-BFE1-6BBD934E727E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_marca</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_4" directorySegmentName="seg_0" id="D3136516-7290-8D3A-FD9D-E91F69660CE7">
+<createdBy>evely</createdBy>
+<createdTime>2026-02-10 01:16:36 UTC</createdTime>
+<ownerDesignName>Transformando el MER en Modelo Relacional</ownerDesignName>
+<engineerTo>
+<item key="3ACE0B4A-63C6-E816-8734-BE0DF2F4F2C8" value="true"/>
+</engineerTo>
+<sourcePk>D24E4A4F-A2FA-6B5B-FC2E-6CAC64E27501</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>Identifica</nameOnSource>
+<nameOnTarget>Pertenece</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>45E0C91A-E333-149F-062B-C641B912D1D3</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>ED990938-9FB4-FC3C-E8A4-0F2F448406BA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
